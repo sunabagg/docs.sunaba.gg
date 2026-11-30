@@ -1,5 +1,5 @@
 # Home
-Welcome to the official docs for Sunaba, A 3D First and Third Person Singleplayer and Multiplayer Sandbox game centered on User Generated Content. Currently in development
+Welcome to the official docs for Sunaba, a 3D game creation system for making and playing singleplayer and multiplayer games, in first and third person, centered on User Generated Content. Currently in development.
 
 !!! note
     Sunaba is still in development. APIs and file formats described here can change between versions. These pages describe libsunaba 0.7.37.
