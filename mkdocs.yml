@@ -27,6 +27,7 @@ nav:
       - Minigames: multiplayer/minigames.md
   - Sunaba Studio:
       - Editor plugins: studio/plugins.md
+      - Publishing: studio/publishing.md
   - Reference:
       - Asset paths: reference/asset-paths.md
       - File types: reference/file-types.md

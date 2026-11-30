@@ -8,7 +8,7 @@
 | `.snb` | A built game or app (`executable` or `minigame`). A zip file. |
 | `.slib` | A built library or editor plugin. A zip file. |
 | `.stpz` | A project template, such as the ones Sunaba Studio ships with. A zip file of a project, with `$TEMPLATE` standing in for the project name. |
-| `.spt` | A publish template, which tells Sunaba Studio how to publish a project. |
+| `.spt` | A [publish template](../studio/publishing.md), which tells Sunaba Studio how to publish a project. |
 
 ## Scenes and entities
 

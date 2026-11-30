@@ -27,6 +27,7 @@ Welcome to the official docs for Sunaba, A 3D First and Third Person Singleplaye
 **Sunaba Studio**
 
 - [Editor plugins](studio/plugins.md): extending Sunaba Studio from your project.
+- [Publishing](studio/publishing.md): publish templates for single-file, Windows, Linux, web and Steam Workshop builds.
 
 **Reference**
 
