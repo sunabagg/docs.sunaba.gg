@@ -5,3 +5,29 @@ theme:
   name: readthedocs
   color_mode: auto
   logo: images/logo.png
+
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Getting started:
+      - Creating a project: getting-started/creating-a-project.md
+      - The project file: getting-started/project-file.md
+      - Building with gamepak: getting-started/gamepak.md
+  - Scripting:
+      - Apps: scripting/apps.md
+      - Entities and behaviors: scripting/entities-and-behaviors.md
+      - Scenes and prefabs: scripting/scenes-and-prefabs.md
+      - Lua: scripting/lua.md
+  - Multiplayer:
+      - Networking: multiplayer/networking.md
+      - Minigames: multiplayer/minigames.md
+  - Sunaba Studio:
+      - Editor plugins: studio/plugins.md
+      - Publishing: studio/publishing.md
+  - Reference:
+      - Asset paths: reference/asset-paths.md
+      - File types: reference/file-types.md
